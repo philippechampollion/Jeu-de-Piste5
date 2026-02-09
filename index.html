@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Ultima Sfida - Il Poeta</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: 'Georgia', serif;
+            background: #fdfaf0;
+            color: #4a1a1a;
+            text-align: center;
+        }
+        .parchment {
+            background: white;
+            padding: 35px;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 2px solid #8e2424;
+            max-width: 450px;
+            width: 85%;
+        }
+        .poem-box {
+            background: #fff9e6;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-style: italic;
+            border-left: 5px solid #d4af37;
+            line-height: 1.6;
+        }
+        .instruction-box {
+            background: #f4f4f4;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: left;
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+        button {
+            background-color: #8e2424;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover { transform: scale(1.05); background-color: #a93226; }
+        .indice-final {
+            display: none;
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #fffde7;
+            border: 2px dashed #d4af37;
+            animation: fadeIn 1s;
+        }
+        .letter { font-size: 70px; display: block; color: #8e2424; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="parchment">
+        <div style="font-size: 40px;">🎭🏛️</div>
+        <h1>L'Épreuve du Poète</h1>
+        
+        <p>Héloïse, pour ton dernier indice, tu dois valider tes talents de poétesse auprès d'un expert local...</p>
+
+        <div class="instruction-box">
+            🇮🇹 <b>LA MISSION :</b><br>
+            1. Ecris 4 alexandrins en italien pour faire l'éloge de Rome<br>
+            2. Montre ces vers à un <b>vrai Romain</b> dans la rue.<br>
+            3. Demande-lui ce qu'il en pense.<br>
+            4. Si tu obtiens un sourire ou un "Brava", c'est gagné !
+        </div>
+
+        <button onclick="reveal()">Le Romain a validé ! ✅</button>
+
+        <div id="result" class="indice-final">
+            👑 <b>INCROYABLE !</b><br>
+            Tu as conquis le cœur de Rome.<br>
+            L'indice est la lettre :
+            <span class="letter">E</span>
+        </div>
+    </div>
+
+    <script>
+        function reveal() {
+            document.getElementById('result').style.display = 'block';
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
